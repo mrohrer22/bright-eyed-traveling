@@ -6,6 +6,7 @@ export default function HomePage () {
                 <p>
                     Browse real recommendations from travelers and share your own favorite destinations.
                 </p>
+                {/* Add image */}
             </div>
-        </main>
+    </main>
 }

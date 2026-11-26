@@ -9,7 +9,7 @@ const NavMenu = () => {
                         Home
                     </Link>
                 </li>
-                {/* <li>
+                {/* <li> Commenting out until other pages are setup
                     <Link className="link" to="/recommendations">
                         Recommendations
                     </Link>

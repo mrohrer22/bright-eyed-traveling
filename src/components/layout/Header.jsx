@@ -3,7 +3,7 @@ import NavMenu from './NavMenu';
 const Header = () => {
     return (
         <header>
-            <div id="test">
+            <div id="header">
                 Bright Eyed Traveling
             </div>
             <NavMenu />

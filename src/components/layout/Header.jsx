@@ -1,4 +1,4 @@
-
+import NavMenu from './NavMenu';
 
 const Header = () => {
     return (
@@ -6,6 +6,7 @@ const Header = () => {
             <div id="test">
                 Bright Eyed Traveling
             </div>
+            <NavMenu />
         </header>
     );
 };

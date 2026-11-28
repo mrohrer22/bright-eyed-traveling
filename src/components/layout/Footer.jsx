@@ -3,8 +3,8 @@ const Footer = () => {
 
     return (
         <footer>
-            {/* Add image */}
-            <div>&copy; {thisYear} Bright Eyed Traveling</div>
+            <img className="footer-image" src="/images/logo.png" alt="BET Logo" />
+            <div className="copyright">&copy; {thisYear} Bright Eyed Traveling</div>
         </footer>
     );
 };

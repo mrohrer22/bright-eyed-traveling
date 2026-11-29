@@ -130,8 +130,13 @@ footer {
 
 }
 
+/* Mobile */
 @media (max-width: 480px) {
+  
   .main-content {
+    min-height: 250px;
+  }
+  .why-choose-BET {
     min-height: 250px;
   }
 }

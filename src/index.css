@@ -3,19 +3,59 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.footer {
-  color: #000000;
-  padding: 10px 0;    /* Vertical spacing */
+header {
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
 }
 
-.copyright {
-  margin: 0;          /* Remove default paragraph spacing */
-  font-size: 0.9em;
-    text-align: center; /* Centers text horizontally */
+.header-image {
+  height: 45px;
+  width: auto;
+}
 
+footer {
+  padding: 15px 20px;
+  width: 100%;
+}
+
+.footer-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 20px;
+  min-height: 80px;
 }
 
 .footer-image {
-    height: 45px;
+  position: absolute;
+  left: 20px;
+  height: 50px;
   width: auto;
+}
+
+.copyright {        
+  font-size: 14px;
+  margin: 0;
+  text-align: center; 
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .footer-logo {
+    position: static;
+    height: 40px;
+  }
+
+  .copyright {
+    font-size: 0.9rem;
+  }
 }

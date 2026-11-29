@@ -3,9 +3,7 @@ import NavMenu from './NavMenu';
 const Header = () => {
     return (
         <header>
-            <div id="header">
-                Bright Eyed Traveling
-            </div>
+            <img className="header-image" src="/images/logo.png" alt="BET Logo" />
             <NavMenu />
         </header>
     );

@@ -9,7 +9,7 @@ const HomePage = () => {
                     Browse real recommendations from travelers and share your own favorite destinations.
                 </p>
             </div>
-            <div className="latest-recommendation-hero">
+            <div className="latest-recommendations">
                 <h2>Latest Recommendations</h2>
                 {/* section for latest recommendations */}
             </div>

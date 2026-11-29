@@ -1,16 +1,19 @@
 header {
-  padding: 15px 30px;
-  display: grid;
-  grid-template-columns: 180px 1fr;
-  align-items: center;  
+    position: relative;
+    padding: 15px 20px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
 }
 
 .header-image {
-  height: 75px;
-  width: auto;
+    height: 75px;
+    width: auto;
+    position: absolute;
+    left: 30px;
 }
 
-.nav-menu{
+.nav-menu {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -31,68 +34,68 @@ header {
 }
 
 .main-content {
-  background-image: url("/images/utah-dhp.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 500px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: left;
-  text-align: left;
-  color: white;
-  padding-left: 40px;
+    background-image: url("/images/utah-dhp.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    text-align: left;
+    color: white;
+    padding-left: 40px;
 }
 
-.latest-recommendation-hero {
+.latest-recommendations {
     background-color: rgb(187, 187, 187);
+    padding: 10px 0;
 }
 
-.latest-recommendation-hero h2 {
+.latest-recommendations h2 {
     text-align: center;
 }
 
 .why-choose-BET {
-  background-image: url("/images/ireland-gc.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 500px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: right;
-  text-align: right;
-  color: white;
-  padding-right: 40px;
+    background-image: url("/images/ireland-gc.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: right;
+    text-align: right;
+    color: white;
+    padding-right: 40px;
 }
 
 footer {
-  padding: 15px 20px;
-  width: 100%;
+    width: 100%;
 }
 
 .footer-content {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 15px 20px;
-  min-height: 80px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    min-height: 50px;
 }
 
 .footer-image {
-  position: absolute;
-  left: 20px;
-  height: 50px;
-  width: auto;
+    position: absolute;
+    left: 20px;
+    height: 50px;
+    width: auto;
 }
 
 .copyright {        
-  font-size: 14px;
-  margin: 0;
-  text-align: center; 
+    font-size: 14px;
+    margin: 0;
+    text-align: center; 
 }
 
 /* Tablet */

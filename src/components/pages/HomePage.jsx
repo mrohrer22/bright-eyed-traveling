@@ -9,13 +9,16 @@ const HomePage = () => {
                     Browse real recommendations from travelers and share your own favorite destinations.
                 </p>
             </div>
-            {/* <figure className="hero-figure"> add image later
-                <img
-                    className="hero-image"
-                    src="/images/gallery-home.jpeg"
-                    alt="Main Entry of Midtown Art Gallery"
-                />
-            </figure> */}
+            <div className="latest-recommendation-hero">
+                <h2>Latest Recommendations</h2>
+                {/* section for latest recommendations */}
+            </div>
+            <div className="why-choose-BET">
+                <h2>Why Bright Eyed Traveling?</h2>
+                <p>No endless travel blogs. Skip the life story and get straight to the recommendation.</p>
+                <p>Real traveler suggestions. Recommendations come from people who have actually visited.</p>
+                <p>Build your own adventure. Use recommendations as inspiration, not a step-by-step itinerary.</p>
+            </div>
         </main>
     );
 };

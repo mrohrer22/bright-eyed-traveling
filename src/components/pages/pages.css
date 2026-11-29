@@ -36,3 +36,42 @@
     color: white;
     padding-right: 40px;
 }
+
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.me-image {
+    width: auto;
+    height: 350px;
+    object-fit: cover;
+}
+
+.origin-story {
+    background-color: rgb(187, 187, 187);
+    padding: 20px;
+}
+
+.origin-story em {
+    padding: 20px;
+}
+
+.thank-you {
+    text-align: center;
+}
+
+.travel-images {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.travel-images img {
+    width: auto;
+    height: 450px;
+}

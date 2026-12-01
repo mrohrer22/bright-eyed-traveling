@@ -111,11 +111,7 @@
     padding: 10px;
     border: 1px solid rgb(150, 150, 150);
     box-sizing: border-box;
-}
-
-.form-row textarea {
-    min-height: 120px;
-    resize: vertical;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 button {

@@ -36,9 +36,9 @@ const SubmitPage = () => {
 
                 <form className="form" onSubmit={handleSubmit}>
                     <label>Your Name</label>
-                    <input type="text" name="name" value={formData.name} onChange={handleChange} />
+                    <input type="text" name="name" value={formData.name} onChange={handleChange} required />
                     <label>Country</label>
-                    <input type="text" name="country" value={formData.country} onChange={handleChange} />
+                    <input type="text" name="country" value={formData.country} onChange={handleChange} required />
                     <label>Location Name</label>
                     <input type="text" name="location" value={formData.location} onChange={handleChange} />
                     <label>Recommendation</label>

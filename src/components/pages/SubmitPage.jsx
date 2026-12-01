@@ -13,7 +13,7 @@ const SubmitPage = () => {
     const isValid = () => {
     return (
         formData.name.trim() !== "" &&
-        formData.location.trim() !== "" &&
+        formData.country.trim() !== "" &&
         formData.recommendation.trim() !== ""
     );
 };
@@ -33,6 +33,32 @@ const SubmitPage = () => {
         setHasErrors(true);
         return;
     }
+
+        const existingRecommendations = JSON.parse(localStorage.getItem("recommendations") || "[]");
+
+        console.log(existingRecommendations)
+
+        const newRecommendation = {
+            name: formData.name,
+            country: formData.country,
+            location: formData.location,
+            recommendation: formData.recommendation,
+        }
+
+        console.log(newRecommendation);
+
+        existingRecommendations.push(newRecommendation);
+
+        localStorage.setItem("recommendations",JSON.stringify(existingRecommendations));
+
+        console.log(localStorage.getItem("recommendations"));
+
+        setFormData({
+            name: "",
+            country: "",
+            location: "",
+            recommendation: "",
+        });
 
         alert("Recommendation submitted! Thank you!");
     };

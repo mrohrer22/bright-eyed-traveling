@@ -94,11 +94,16 @@
 }
 
 .form {
-    display: grid;
-    grid-template-columns: 180px 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 20px;
     border: 1px solid black;
     padding: 40px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
 }
 
 .form label {
@@ -132,5 +137,9 @@ button {
 
 .form label.required::after {
     content: " *";
+    color: red;
+}
+
+.error {
     color: red;
 }

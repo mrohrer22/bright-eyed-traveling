@@ -1,13 +1,22 @@
 import { useState } from "react";
 
 const SubmitPage = () => {
-    
     const [formData, setFormData] = useState({
         name: "",
         country: "",
         location: "",
         recommendation: "",
     });
+
+    const [hasErrors, setHasErrors] = useState(false);
+
+    const isValid = () => {
+    return (
+        formData.name.trim() !== "" &&
+        formData.location.trim() !== "" &&
+        formData.recommendation.trim() !== ""
+    );
+};
 
     const handleChange = (e) => {
         const { name, value } = e.target;
@@ -19,6 +28,12 @@ const SubmitPage = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
+        
+        if (!isValid()) {
+        setHasErrors(true);
+        return;
+    }
+
         alert("Recommendation submitted! Thank you!");
     };
 
@@ -35,14 +50,31 @@ const SubmitPage = () => {
                 </div>
 
                 <form className="form" onSubmit={handleSubmit}>
-                    <label className="required">Your Name</label>
-                    <input type="text" name="name" value={formData.name} onChange={handleChange} required />
-                    <label className="required">Country</label>
-                    <input type="text" name="country" value={formData.country} onChange={handleChange} required />
-                    <label>Location Name</label>
-                    <input type="text" name="location" value={formData.location} onChange={handleChange} />
-                    <label>Recommendation</label>
-                    <textarea name="recommendation" value={formData.recommendation} onChange={handleChange} maxLength="200" rows="4" />
+                    <div className="field-group">
+                        <label className="required">Your Name</label>
+                        <input type="text" name="name" value={formData.name} onChange={handleChange} />
+                            {hasErrors && formData.name.trim() === "" && (
+                                <p className="error">Name is required.</p>
+                            )}
+                    </div>
+                    <div className="field-group">
+                        <label className="required">Country</label>
+                        <input type="text" name="country" value={formData.country} onChange={handleChange} />
+                                {hasErrors && formData.country.trim() === "" && (
+                                    <p className="error">Country is required.</p>
+                                )}
+                    </div>
+                    <div className="field-group">
+                        <label>Location Name</label>
+                        <input type="text" name="location" value={formData.location} onChange={handleChange} />
+                    </div>
+                    <div className="field-group">
+                        <label className="required">Recommendation</label>
+                        <textarea name="recommendation" value={formData.recommendation} onChange={handleChange} maxLength="200" rows="4"/>
+                                {hasErrors && formData.recommendation.trim() === "" && (
+                                    <p className="error">Recommendation is required.</p>
+                                )}
+                    </div>
                     <button type="submit">Submit</button>
                 </form>
             </div>

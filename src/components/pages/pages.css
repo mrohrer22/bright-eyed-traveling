@@ -1,0 +1,77 @@
+.main-content {
+    background-image: url("/images/utah-dhp.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    text-align: left;
+    color: white;
+    padding-left: 40px;
+}
+
+.latest-recommendations {
+    background-color: rgb(187, 187, 187);
+    padding: 10px 0;
+}
+
+.latest-recommendations h2 {
+    text-align: center;
+}
+
+.why-choose-BET {
+    background-image: url("/images/ireland-gc.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: right;
+    text-align: right;
+    color: white;
+    padding-right: 40px;
+}
+
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.me-image {
+    width: auto;
+    height: 350px;
+    object-fit: cover;
+}
+
+.origin-story {
+    background-color: rgb(187, 187, 187);
+    padding: 20px;
+}
+
+.origin-story em {
+    padding: 30px;
+}
+
+.thank-you {
+    text-align: center;
+}
+
+.travel-images {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.travel-images img {
+    width: auto;
+    height: 450px;
+}

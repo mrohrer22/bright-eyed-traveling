@@ -75,3 +75,35 @@
     width: auto;
     height: 450px;
 }
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.form {
+  align-content: center;
+  gap: 20px;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.form input,
+.form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.preview {
+  align-content: center;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.preview p {
+  margin: 8px;
+}

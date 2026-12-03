@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Megan",
+        "country": "Ireland",
+        "location": "Cliffs of Moher",
+        "recommendation": "Beautiful coastal cliffs with incredible views and scenic walking paths."
+    },
+    {
+        "name": "Caroline",
+        "country": "United States",
+        "location": "Arches National Park",
+        "recommendation": "Unique sandstone arches, stunning desert landscapes, and excellent hiking opportunities."
+    },
+    {
+        "name": "Alex",
+        "country": "United States",
+        "location": "Yellowstone National Park",
+        "recommendation": "Great hiking, wildlife viewing, and incredible geothermal features."
+    }
+]

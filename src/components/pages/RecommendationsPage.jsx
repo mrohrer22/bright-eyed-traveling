@@ -1,14 +1,18 @@
 import { useEffect, useState } from "react";
+import starterRecommendations from "../../data/recommendations.json";
 
 const RecommendationsPage = () => {
-
+    
     const [recommendations, setRecommendations] = useState([]);
 
     useEffect(() => {
         const storedRecommendations =
             JSON.parse(localStorage.getItem("recommendations")) || [];
 
-        setRecommendations(storedRecommendations);
+        setRecommendations([
+            ...storedRecommendations,
+            ...starterRecommendations,
+        ]);
     }, []);
 
     return (

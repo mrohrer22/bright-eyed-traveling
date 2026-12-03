@@ -142,3 +142,8 @@ button {
 .error {
     color: red;
 }
+
+.heading {
+    padding: 20px;
+}
+

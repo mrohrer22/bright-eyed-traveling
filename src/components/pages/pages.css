@@ -75,3 +75,70 @@
     width: auto;
     height: 450px;
 }
+
+.container {
+    padding: 40px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.header img {
+    height: 250px;
+    width: auto;
+    object-fit: cover;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid black;
+    padding: 40px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form label {
+    font-weight: bold;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(150, 150, 150);
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    background-color: rgba(39, 93, 134);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    width: 100px;
+    align-self: center;
+}
+
+.form button:hover {
+    opacity: 0.9;
+}
+
+.form label.required::after {
+    content: " *";
+    color: red;
+}
+
+.error {
+    color: red;
+}

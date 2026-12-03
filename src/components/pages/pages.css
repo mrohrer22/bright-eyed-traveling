@@ -147,3 +147,15 @@ button {
     padding: 20px;
 }
 
+.recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+}
+
+.recommendation-card {
+    border: 1px solid rgb(150, 150, 150);
+    padding: 20px;
+}
+

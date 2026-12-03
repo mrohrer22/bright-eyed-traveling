@@ -159,3 +159,16 @@ button {
     padding: 20px;
 }
 
+.latest-recommendation-cards {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.latest-recommendation-card {
+    width: 350px;
+    min-height: 120px;
+    border: 1px solid rgb(150, 150, 150);
+    padding: 20px;
+}

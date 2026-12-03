@@ -4,6 +4,7 @@ import Footer from './components/layout/Footer'
 import HomePage from './components/pages/HomePage';
 import AboutPage from './components/pages/AboutPage';
 import SubmitPage from './components/pages/SubmitPage';
+import RecommendationsPage from './components/pages/RecommendationsPage';
 import './App.css'
 import { Routes, Route, BrowserRouter, Navigate } from 'react-router-dom';
 
@@ -15,10 +16,7 @@ function App() {
             <Header />
               <Routes>
                   <Route path="/" element={<HomePage />} />
-                  {/* <Route
-                      path="/recommendations"
-                      element={<RecommendationsPage />}
-                  /> */}
+                  <Route path="/recommendations" element={<RecommendationsPage />}/>
                   <Route path="/submit" element={<SubmitPage />}/>
                   <Route path="/about" element={<AboutPage />} />
                   <Route path="*" element={<Navigate to="/" />} />

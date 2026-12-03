@@ -1,7 +1,5 @@
 import { useEffect, useState } from "react";
 
-
-
 const RecommendationsPage = () => {
 
     const [recommendations, setRecommendations] = useState([]);

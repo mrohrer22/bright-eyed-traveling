@@ -13,15 +13,6 @@
     padding-left: 40px;
 }
 
-.latest-recommendations {
-    background-color: rgb(187, 187, 187);
-    padding: 10px 0;
-}
-
-.latest-recommendations h2 {
-    text-align: center;
-}
-
 .why-choose-BET {
     background-image: url("/images/ireland-gc.jpg");
     background-size: cover;
@@ -141,4 +132,48 @@ button {
 
 .error {
     color: red;
+}
+
+.heading {
+    padding: 20px;
+}
+
+.recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+}
+
+.recommendation-card {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    background-color: rgba(150, 150, 150, 0.671);
+}
+
+.latest-recommendations {
+    background-color: rgb(187, 187, 187);
+    padding-bottom: 20px;
+}
+
+.latest-recommendations h2 {
+    text-align: center;
+}
+
+.latest-recommendations {
+    padding: 20px;
+}
+
+.latest-recommendation-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.latest-recommendation-card {
+    width: 350px;
+    min-height: 120px;
+    border: 1px solid rgb(150, 150, 150);
+    padding: 20px;
 }

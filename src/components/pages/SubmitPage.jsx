@@ -2,6 +2,7 @@ import { useState } from "react";
 import PageHeading from "../layout/PageHeading";
 
 const SubmitPage = () => {
+    // Track form field values
     const [formData, setFormData] = useState({
         name: "",
         country: "",
@@ -11,14 +12,16 @@ const SubmitPage = () => {
 
     const [hasErrors, setHasErrors] = useState(false);
 
+    // Validate required fields before submission
     const isValid = () => {
-    return (
-        formData.name.trim() !== "" &&
-        formData.country.trim() !== "" &&
-        formData.recommendation.trim() !== ""
-    );
-};
-
+        return (
+            formData.name.trim() !== "" &&
+            formData.country.trim() !== "" &&
+            formData.recommendation.trim() !== ""
+        );
+    };
+    
+    // Update form state when the user types
     const handleChange = (e) => {
         const { name, value } = e.target;
         setFormData ((prevData) => ({
@@ -27,6 +30,7 @@ const SubmitPage = () => {
         }));
     };
 
+    // Save recommendation to localStorage
     const handleSubmit = (e) => {
         e.preventDefault();
         

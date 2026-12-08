@@ -9,6 +9,7 @@ const RecommendationsPage = () => {
     const [recommendations, setRecommendations] = useState([]);
     const [searchTerm, setSearchTerm] = useState("");
 
+    // Load default and user-submitted recommendations
     useEffect(() => {
         const storedRecommendations =
             JSON.parse(localStorage.getItem("recommendations")) || [];
@@ -19,10 +20,12 @@ const RecommendationsPage = () => {
         ]);
     }, []);
 
+    // Update search term as the user types
     const handleSearchChange = (e) => {
         setSearchTerm(e.target.value);
     }
 
+    // Filter recommendations by country
     const filteredRecommendations = 
         recommendations.filter((recommendation) =>
             recommendation.country

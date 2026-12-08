@@ -4,6 +4,7 @@ import RecommendationCard from '../../recommendations/RecommendationCard';
 const HomePage = () => {
     const recommendations = [...recommendationsData];
 
+    // Display the most recent recommendations on the home page
     const latestRecommendations = recommendations.slice(-3);
 
     return (

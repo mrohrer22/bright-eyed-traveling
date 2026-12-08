@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import PageHeading from "../layout/PageHeading";
 import starterRecommendations from "../../recommendations/recommendations.json";
 import RecommendationCard from "../../recommendations/RecommendationCard";
 import SearchBar from "../../recommendations/SearchBar";
@@ -30,11 +31,7 @@ const RecommendationsPage = () => {
         );
     return (
         <main>
-            <div className="heading">
-                <h1>Recommendations</h1>
-                <p><strong>Find Your Next Adventure</strong></p>
-                <p>Browse recommendations from travelers around the world. Search by country and discover places worth visiting without reading through lengthy travel blogs.</p>
-            </div>
+            <PageHeading title="Recommendations" subtitle="Find Your Next Adventure" description="Browse recommendations from travelers around the world. Search by country and discover places worth visiting without reading through lengthy travel blogs." />
             <SearchBar searchTerm={searchTerm} handleSearchChange={handleSearchChange} />
             <div className="recommendations">
                 {filteredRecommendations.length > 0 ? (

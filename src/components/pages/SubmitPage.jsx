@@ -1,4 +1,5 @@
 import { useState } from "react";
+import PageHeading from "../layout/PageHeading";
 
 const SubmitPage = () => {
     const [formData, setFormData] = useState({
@@ -67,11 +68,7 @@ const SubmitPage = () => {
         <main>
             <div className="container">
                 <div className="header">
-                    <div className="header-text">
-                        <h1>Submit a Recommendation</h1>
-                        <p><strong>Share a Place Worth Visiting </strong></p>
-                        <p>Help future travelers discover destinations by sharing a quick recommendation. Skip the travel blog and get straight to the good stuff.</p>
-                    </div>
+                    <PageHeading title="Submit a Recommendation" subtitle="Share a Place Worth Visiting" description="Help future travelers discover destinations by sharing a quick recommendation. Skip the travel blog and get straight to the good stuff." />
                     <img src="/images/ireland-cliffsmoher.jpg" alt="Image of Cliffs of Moher, Ireland" />
                 </div>
 

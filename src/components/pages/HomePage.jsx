@@ -1,5 +1,5 @@
-import { Link } from 'react-router';
-import recommendationsData from "../../data/recommendations.json";
+import recommendationsData from "../../recommendations/recommendations.json";
+import RecommendationCard from '../../recommendations/RecommendationCard';
 
 const HomePage = () => {
     const recommendations = [...recommendationsData];
@@ -19,13 +19,11 @@ const HomePage = () => {
 
                 <div className="latest-recommendation-cards">
                     {latestRecommendations.map((recommendation, index) => (
-                        <div className="latest-recommendation-card" key={index}>
-                            <h3>{recommendation.name} | {" "}
-                                {recommendation.location} | {" "}
-                                {recommendation.country}</h3>
-                            <p>{recommendation.recommendation}</p>
-                        </div>
-                    ))} 
+                        <RecommendationCard
+                            key={index}
+                            recommendation={recommendation}
+                        />
+                    ))}
                 </div>
                 </div>
             <div className="why-choose-BET">

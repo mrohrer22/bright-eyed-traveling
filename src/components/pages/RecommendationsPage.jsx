@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import starterRecommendations from "../../data/recommendations.json";
+import starterRecommendations from "../../recommendations/recommendations.json";
+import RecommendationCard from "../../recommendations/RecommendationCard";
 
 const RecommendationsPage = () => {
     
@@ -27,10 +28,10 @@ const RecommendationsPage = () => {
             </div>
             <div className="recommendations">
                 {recommendations.map((recommendation, index) => (
-                    <div className="recommendation-card" key={index}>
-                        <h3>{recommendation.name} | {recommendation.location} | {recommendation.country}</h3>
-                        <p>{recommendation.recommendation}</p>
-                    </div>
+                    <RecommendationCard
+                        key={index}
+                        recommendation={recommendation}
+                    />
                 ))}
             </div>
         </main>

@@ -183,3 +183,20 @@ button {
     border: 1px solid black;
     box-sizing: border-box;
 }
+
+.empty-state {
+    text-align: center;
+    color: brown;
+    font-weight: bold;
+    animation: fadeIn 1s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

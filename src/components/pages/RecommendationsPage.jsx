@@ -37,12 +37,16 @@ const RecommendationsPage = () => {
             </div>
             <SearchBar searchTerm={searchTerm} handleSearchChange={handleSearchChange} />
             <div className="recommendations">
-                {filteredRecommendations.map((recommendation, index) => (
-                    <RecommendationCard
-                        key={index}
-                        recommendation={recommendation}
-                    />
-                ))}
+                {filteredRecommendations.length > 0 ? (
+                    filteredRecommendations.map((recommendation, index) => (
+                        <RecommendationCard
+                            key={index}
+                            recommendation={recommendation}
+                        />
+                    ))
+                ) : (
+                    <p className="empty-state">No recommendations found for "{searchTerm}".</p>
+                )}
             </div>
         </main>
     );

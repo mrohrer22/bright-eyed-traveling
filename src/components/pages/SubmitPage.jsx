@@ -11,6 +11,7 @@ const SubmitPage = () => {
     });
 
     const [hasErrors, setHasErrors] = useState(false);
+    const [submitted, setSubmitted] = useState(false);
 
     // Validate required fields before submission
     const isValid = () => {
@@ -24,6 +25,7 @@ const SubmitPage = () => {
     // Update form state when the user types
     const handleChange = (e) => {
         const { name, value } = e.target;
+        setSubmitted(false);
         setFormData ((prevData) => ({
             ...prevData,
             [name]: value,
@@ -41,8 +43,6 @@ const SubmitPage = () => {
 
         const existingRecommendations = JSON.parse(localStorage.getItem("recommendations") || "[]");
 
-        console.log(existingRecommendations)
-
         const newRecommendation = {
             name: formData.name,
             country: formData.country,
@@ -50,13 +50,9 @@ const SubmitPage = () => {
             recommendation: formData.recommendation,
         }
 
-        console.log(newRecommendation);
-
         existingRecommendations.push(newRecommendation);
 
         localStorage.setItem("recommendations",JSON.stringify(existingRecommendations));
-
-        console.log(localStorage.getItem("recommendations"));
 
         setFormData({
             name: "",
@@ -65,7 +61,8 @@ const SubmitPage = () => {
             recommendation: "",
         });
 
-        alert("Recommendation submitted! Thank you!");
+        setHasErrors(false);
+        setSubmitted(true);
     };
 
     return (
@@ -104,6 +101,11 @@ const SubmitPage = () => {
                     </div>
                     <button type="submit">Submit</button>
                 </form>
+                {submitted && (
+                    <p className="success-message">
+                        Recommendation submitted! Thank you!
+                    </p>
+                )}
             </div>
         </main>
     );

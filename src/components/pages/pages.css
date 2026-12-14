@@ -154,6 +154,13 @@ button {
     color: red;
 }
 
+.success-message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
 .heading {
     padding: 20px;
 }

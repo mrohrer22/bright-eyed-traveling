@@ -8,7 +8,7 @@ const AboutPage = () => {
                 I'm a software development student with a passion for learning, problem-solving, and building applications that make everyday tasks easier. </p>
                 <p>Bright Eyed Traveling was inspired by a frustration I've experienced while planning trips: finding useful recommendations often means sorting through pages of travel blogs, social media posts, and personal stories before finding the information you're actually looking for.</p>
             </div>
-                <img className="me-image" src="/images/about-me.JPG" alt="Image of Me" />
+                <img className="me-image" src="images/about-me.JPG" alt="Image of Me" />
             </section>
             <div className="origin-story">
                 <p><strong>The name Bright Eyed comes from something my grandfather used to say: </strong></p>

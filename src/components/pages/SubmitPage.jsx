@@ -70,7 +70,7 @@ const SubmitPage = () => {
             <div className="container">
                 <div className="header">
                     <PageHeading title="Submit a Recommendation" subtitle="Share a Place Worth Visiting" description="Help future travelers discover destinations by sharing a quick recommendation. Skip the travel blog and get straight to the good stuff." />
-                    <img src="/images/ireland-cliffsmoher.jpg" alt="Image of Cliffs of Moher, Ireland" />
+                    <img src="images/ireland-cliffsmoher.jpg" alt="Image of Cliffs of Moher, Ireland" />
                 </div>
 
                 <form className="form" onSubmit={handleSubmit}>

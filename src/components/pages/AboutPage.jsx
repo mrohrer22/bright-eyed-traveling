@@ -21,9 +21,9 @@ const AboutPage = () => {
                     <p><strong>Thanks for visiting Bright Eyed Traveling, and safe travels wherever your next adventure takes you! ✈️</strong></p>
                 </div>
                 <div className="travel-images">
-                    <img className="utah-delicate" src="/images/utah-delicate.jpg" alt="Me walking to Delicate Arch, Utah" />
-                    <img className="ireland-gc-wc" src="/images/ireland-gc-wc.JPG" alt="Image of Me with my friend in the Giant's Causeway" />
-                    <img className="utah-canyonlands" src="/images/utah-canyonlands.jpg" alt="Image of Me with my friend in the Canyonlands, Utah" />
+                    <img className="utah-delicate" src="images/utah-delicate.jpg" alt="Me walking to Delicate Arch, Utah" />
+                    <img className="ireland-gc-wc" src="images/ireland-gc-wc.JPG" alt="Image of Me with my friend in the Giant's Causeway" />
+                    <img className="utah-canyonlands" src="images/utah-canyonlands.jpg" alt="Image of Me with my friend in the Canyonlands, Utah" />
                 </div>
             </section>
         </main>
